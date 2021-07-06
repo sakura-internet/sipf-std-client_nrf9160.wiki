@@ -32,3 +32,7 @@ UARTの接続設定は以下のとおりです。
 - [IPアドレス(SIM)認証](ip_auth)
 - [オブジェクト送信](object_client)
 - [FOTA](fota)
+
+## リファレンス
+- [コマンド](commands)
+- [レジスタ](registers)
