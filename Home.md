@@ -34,5 +34,6 @@ UARTの接続設定は以下のとおりです。
 - [FOTA](fota)
 
 ## リファレンス
+- [起動シーケンス](boot_sequence)
 - [コマンド](commands)
 - [レジスタ](registers)
