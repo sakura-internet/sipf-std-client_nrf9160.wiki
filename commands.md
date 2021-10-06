@@ -61,8 +61,8 @@ $$TX <TAG_ID> <TYPE> <VALUE>
 | 07 | int64      | 符号付き64bint整数       |
 | 08 | float32    | IEE754 32bit浮動小数点数 |
 | 09 | float64    | IEE754 64bit浮動小数点数 |
-| 10 | bin_base64 | バイナリ                |
-| 20 | str_utf8   | 文字列                  |
+| 10 | binary     | バイナリ                |
+| 20 | str.utf8   | 文字列                  |
 
 #### VALUE
 `TYPE`に対応したバイナリ表現を16進文字列で指定します。  
@@ -91,6 +91,41 @@ $$TX 03 08 4048F5C3
 33267B39D018447596CABEE93441F77D
 OK
 ```
+
+## `$$RX` オブジェクト受信
+モノプラットフォームに届いているオブジェクトを受信します。
+
+### コマンド
+```
+$$RX
+```
+
+### レスポンス
+```
+$$RX
+<OTID>
+<USER_SEND_DATETIME_MS>
+<SIPF_RECEIVE_DATTIME_MS>
+<REMAIN>
+<OBJECT_QTY>
+<OBJECT>
+ :
+ :
+OK
+```
+`OTID`: 受信メッセージのオブジェクト送信ID(OTID)  
+`USER_SEND_DATTIME_MS`: ユーザーが送信した時刻。HEX文字列で表現したUNIXエポックからの経過時間(ミリ秒単位)。未指定の場合は`0`。  
+`SIPF_RECEIVE_DATTIME_MS`: モノプラットフォームが受信した時刻。HEX文字列で表現したUNIXエポックからの経過時間(ミリ秒単位)。  
+`REMAIN`: 未受信メッセージの有無。未受信のメッセージがある場合は`1`、ない場合は`0`  
+`OBJCECT_QTY`: 受信メッセージに含まれるオブジェクトの数  
+`OBJECT`: 受信したオブジェクト。  
+
+`OBJECT`は以下のパラメータで構成されます。
+```
+'<TYPE>` `<TAG_ID>` `<VALUE_LEN>` `<VALUE>`
+```
+
+`TYPE`、`TAG_ID`、`VALUE`については`$$TXコマンド`を参照ください。
 
 ## `$$UNLOCK` アンロック
 管理コマンドの実行をアンロックします。  
