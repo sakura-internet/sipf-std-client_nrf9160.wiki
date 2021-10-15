@@ -23,7 +23,7 @@ UARTの接続設定は以下のとおりです。
 
 ### リリース
 - [v.0.1.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/BETA1_v0.1.0) - クローズドβ1向け
-- v.0.2.0 - クローズドβ2向け
+- [v.0.2.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/BETA2_v0.2.0) - クローズドβ2向け
 
 ### クローズドβサービス向けの仕様について
 現時点ではクローズドβサービス向けに限定的な仕様となっています。   
