@@ -39,8 +39,14 @@ OK
 
 ## `$$TX` オブジェクト送信
 計測データ等の数値とメタ情報からなるオブジェクトを送信する機能です。
+
+`ver 0.2.0以前`: オブジェクトを1つ送信します。
 ```
 $$TX <TAG_ID> <TYPE> <VALUE>
+```
+`Ver 0.3.0以降`: オブジェクトを1つ以上送信します。
+```
+$$TX <TAG_ID> <TYPE> <VALUE> [<TAG_ID> <TYPE> <VAUE> ...]
 ```
 #### TAG_ID
 タグID、VLAUEの識別のために付与するIDです。  
@@ -76,7 +82,7 @@ $$TX 00 04 01020304
 OK
 ```
 
-#### TAG_ID:0x01 TYPE:STR_UTF8 VALUE:"012345"を送信
+#### TAG_ID:0x01 TYPE:str.utf8 VALUE:"012345"を送信
 "012345"の文字コードを16進数表現した`30` `31` `32` `33` `34` `35`を`VALUE`に指定します。
 ```
 $$TX 01 20 303132333435
@@ -89,6 +95,13 @@ OK
 ```
 $$TX 03 08 4048F5C3
 33267B39D018447596CABEE93441F77D
+OK
+```
+
+#### `ver 0.3.0以降` TAG_ID:01 TYPE:uint8 VALUE: 1 と TAG_ID:02 TYPE:str.utf8 VALUE: Hello World を送信
+```
+$$TX 01 00 01 02 20 48656C6C6F20776F726C64
+E1246489A02140E1A824DF20EEE3BDBD
 OK
 ```
 
@@ -120,9 +133,14 @@ OK
 `OBJCECT_QTY`: 受信メッセージに含まれるオブジェクトの数  
 `OBJECT`: 受信したオブジェクト。  
 
-`OBJECT`は以下のパラメータで構成されます。
+`OBJECT`は以下のパラメータで構成されます。  
+`ver 0.3.0以前`
 ```
 '<TYPE>` `<TAG_ID>` `<VALUE_LEN>` `<VALUE>`
+```
+`ver 0.3.1以前`
+```
+`<TAG_ID>` `<TYPE>` `<VALUE_LEN>` `<VALUE>`
 ```
 
 `TYPE`、`TAG_ID`、`VALUE`については`$$TXコマンド`を参照ください。
@@ -138,6 +156,12 @@ $$UNLOCK UNLOCK
 ## `$$UPDATE` ファームウェアアップデート
 ファームウェアのアップデートを実行します。
 
+#### 最新バージョンへ更新
 ```
 $$UPDATE UPDATE
+```
+
+#### `ver 0.3.0以降` バージョンを指定して更新
+```
+$$UPDATE VERSION <VERSION>
 ```
