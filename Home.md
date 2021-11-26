@@ -22,10 +22,10 @@ UARTの接続設定は以下のとおりです。
   - 24pin DIP基板 : SCM-LTEM1NRF rev.B
 
 ### リリース
-- [v.0.1.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/BETA1_v0.1.0) - クローズドβ1向け
-- [v.0.2.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/BETA2_v0.2.0) - クローズドβ2向け
-- [v.0.3.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.3.0) - 複数オブジェクト送信対応 / FOTAバージョン指定対応
-- [v.0.3.1](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.3.1) - 受信オブジェクトパラメータ順変更
+- [v.0.1.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/BETA1_v0.1.0) (beta1_v0.1.0_210706.073149) - クローズドβ1向け
+- [v.0.2.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/BETA2_v0.2.0) (beta2_v0.2.0_211012.103522) - クローズドβ2向け
+- [v.0.3.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.3.0) (v0.3.0_211119.113155) - 複数オブジェクト送信対応 / FOTAバージョン指定対応
+- [v.0.3.1](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.3.1) (v0.3.1_211119.114714) - 受信オブジェクトパラメータ順変更
 
 ### クローズドβサービス向けの仕様について
 現時点ではクローズドβサービス向けに限定的な仕様となっています。   
