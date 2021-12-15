@@ -32,6 +32,13 @@ $$TX 03 08 4048F5C3
 OK
 ```
 
+#### `ver 0.3.0以降` TAG_ID:01 TYPE:uint8 VALUE: 1 と TAG_ID:02 TYPE:str.utf8 VALUE: Hello World を送信
+```
+$$TX 01 00 01 02 20 48656C6C6F20776F726C64
+E1246489A02140E1A824DF20EEE3BDBD
+OK
+```
+
 # オブジェクト受信
 
 数値等の値とメタ情報からなる`オブジェクト`を受信する機能です。
