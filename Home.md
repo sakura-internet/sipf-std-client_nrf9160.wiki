@@ -30,7 +30,7 @@ UARTの接続設定は以下のとおりです。
 - [v0.3.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.3.0) (v0.3.0_211119.113155) - 複数オブジェクト送信対応 / FOTAバージョン指定対応
 - [v0.3.1](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.3.1) (v0.3.1_211119.114714) - 受信オブジェクトパラメータ順変更
 - [v0.4.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.4.0) (v0.4.0) - ファイル送受信機能対応 / ターゲットボード追加
-- [v0.4.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.4.1) (v0.4.1) - v0.4.0の不具合を修正
+- [v0.4.1](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.4.1) (v0.4.1) - v0.4.0の不具合を修正
 
 ### クローズドβサービス向けの仕様について
 現時点ではクローズドβサービス向けに限定的な仕様となっています。   
