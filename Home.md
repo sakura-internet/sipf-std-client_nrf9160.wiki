@@ -1,6 +1,6 @@
 # sipf-std-client_nrf9160
 ## はじめに
-sipf-std-client_nrf9160は`さくらのモノプラットフォーム`の標準クライアントファームウェアです。   
+sipf-std-client_nrf9160は[さくらのモノプラットフォーム](https://iot.sakura.ad.jp/platform/)の標準クライアントファームウェアです。   
 Nordic Semiconductor社のLTE-M/NB IoT搭載SoC [nRF9160](https://www.nordicsemi.com/Products/nRF9160?lang=ja-JP) をターゲットにしています。
 
 ### できること
