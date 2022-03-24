@@ -4,7 +4,7 @@ sipf-std-client_nrf9160は[さくらのモノプラットフォーム](https://i
 Nordic Semiconductor社のLTE-M/NB IoT搭載SoC [nRF9160](https://www.nordicsemi.com/Products/nRF9160?lang=ja-JP) をターゲットにしています。
 
 ### できること
-UARTから[コマンド](commands)を送ることで`さくらのモノプラットフォーム`への認証、オブジェクトの送信が行えます。
+UARTから[コマンド](commands)を送ることで、さくらのモノプラットフォームへの認証、オブジェクトの送信が行えます。
 
 UARTの接続設定は以下のとおりです。
 
