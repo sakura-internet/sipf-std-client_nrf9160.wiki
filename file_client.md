@@ -22,7 +22,7 @@ OK
 ファイルID `FPUT_TEST`をダウンロード。
 
 ```
-$$GET FPUT_TEST
+$$FGET FPUT_TEST
 <XMODEM受信>
 
 00000100
