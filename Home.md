@@ -43,9 +43,9 @@ UARTの接続設定は以下のとおりです。
 - [コマンド](commands)
 - [レジスタ](registers)
 
-### 対象デバイスに固有の事項
+## 対象デバイスに固有の事項
 
-#### SCO-M5SNRF9160 rev.B / SCM-LTEM1NRF rev.B
+### SCO-M5SNRF9160 rev.B / SCM-LTEM1NRF rev.B
 
 `WAKE_IN` 端子をSoftwareReest要求ピンとして使用してます。
 
