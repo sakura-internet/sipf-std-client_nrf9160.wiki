@@ -42,3 +42,14 @@ UARTの接続設定は以下のとおりです。
 - [起動シーケンス](boot_sequence)
 - [コマンド](commands)
 - [レジスタ](registers)
+
+### 対象デバイスに固有の事項
+
+#### SCO-M5SNRF9160 rev.B / SCM-LTEM1NRF rev.B
+
+`WAKE_IN` 端子をSoftwareReest要求ピンとして使用してます。
+
+`WAKE_IN` 端子をHIにすることでソフトウェアリセットを実行します。  
+数ms程度、HIを維持した後、LOに戻してください。
+
+注) Software Resetの実行を要求ピンなのでHIを維持してもリセット状態を継続しません。
