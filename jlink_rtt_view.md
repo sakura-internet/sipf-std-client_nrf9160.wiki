@@ -43,4 +43,4 @@ CONFIG_GNSS_LOG_LEVEL_DBG=y
 #CONFIG_GNSS_LOG_LEVEL_ERR=y
 ```
 
-**例: sipf, fota, gnssの各ログのDEBUGレベル以上のログを出力**
+**例: prj.conf.productionを編集、sipf, fota, gnssの各ログのDEBUGレベル以上のログを出力する設定に変更**
