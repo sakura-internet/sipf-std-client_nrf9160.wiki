@@ -1,6 +1,6 @@
-# LOG_*()関数(J-Link RTT出力)の表示について
+# Logging(J-Link RTT)出力の表示について
 
-J-Linkを接続している場合、[J-Link RTT Viewer](https://www.segger.com/products/debug-probes/j-link/tools/rtt-viewer/)で、`LOG_*`関数による出力を見ることができます。
+J-Linkを接続している場合、[J-Link RTT Viewer](https://www.segger.com/products/debug-probes/j-link/tools/rtt-viewer/)で[ZephyrOSのLogging](https://docs.zephyrproject.org/latest/services/logging/index.html)による出力を見ることができます。
 
 ## 接続方法
 
