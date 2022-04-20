@@ -31,6 +31,7 @@ UARTの接続設定は以下のとおりです。
 - [v0.3.1](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.3.1) (v0.3.1_211119.114714) - 受信オブジェクトパラメータ順変更
 - [v0.4.0](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.4.0) (v0.4.0) - β4以降のファイル送受信機能対応 / ターゲットボード追加
 - [v0.4.1](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.4.1) (v0.4.1) - v0.4.0の不具合を修正
+- [v0.4.2](https://github.com/sakura-internet/sipf-std-client_nrf9160/releases/tag/v0.4.2) (v0.4.2) - `$$FGET`コマンドの不具合を修正
 
 ## 機能
 - [IPアドレス(SIM)認証](ip_auth)
