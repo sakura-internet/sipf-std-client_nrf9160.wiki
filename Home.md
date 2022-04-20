@@ -44,6 +44,10 @@ UARTの接続設定は以下のとおりです。
 - [コマンド](commands)
 - [レジスタ](registers)
 
+## 補足情報
+
+- [Logging(J-Link RTT)出力の表示について](jlink_rtt_view)
+
 ## 対象デバイスに固有の事項
 
 ### SCO-M5SNRF9160 rev.B / SCM-LTEM1NRF rev.B
